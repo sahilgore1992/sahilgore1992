@@ -21,4 +21,4 @@ I bring 9+ years of cross-industry experience turning complex data into business
 - **Business Analysis & Delivery:** Certified Scrum Master (CSM), BRDs & User Stories, SRS & Wireframes, SIT/UAT, Stakeholder Management
 
 ## Featured Projects
-- *- **[Road Safety Data Analysis in Great Britain (2025)](https://github.com/sahilgore1992/road-safety-analysis-gb-2025)** — Exploratory and statistical analysis of UK Department for Transport open data (101,525 collisions) examining factors associated with fatal and serious outcomes.
+- **[Road Safety Data Analysis in Great Britain (2025)](https://github.com/sahilgore1992/road-safety-analysis-gb-2025)** — Exploratory and statistical analysis of UK Department for Transport open data (101,525 collisions) examining factors associated with fatal and serious outcomes.
